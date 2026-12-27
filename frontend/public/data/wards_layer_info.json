@@ -1,0 +1,124 @@
+{
+ "currentVersion": 10.22,
+ "id": 64,
+ "name": "Wards Municipality",
+ "type": "Feature Layer",
+ "description": "",
+ "geometryType": "esriGeometryPolygon",
+ "copyrightText": "",
+ "parentLayer": {
+  "id": 62,
+  "name": "Administrative Unit"
+ },
+ "subLayers": [],
+ "minScale": 0,
+ "maxScale": 0,
+ "drawingInfo": {
+  "renderer": {
+   "type": "simple",
+   "symbol": {
+    "type": "esriSFS",
+    "style": "esriSFSSolid",
+    "color": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "outline": {
+     "type": "esriSLS",
+     "style": "esriSLSDash",
+     "color": [
+      179,
+      153,
+      235,
+      255
+     ],
+     "width": 1
+    }
+   },
+   "label": "",
+   "description": ""
+  },
+  "transparency": 0,
+  "labelingInfo": null
+ },
+ "defaultVisibility": false,
+ "extent": {
+  "xmin": 121831.68467670644,
+  "ymin": 1753941.2098534151,
+  "xmax": 487221.75100283633,
+  "ymax": 2183640.250690076,
+  "spatialReference": {
+   "wkid": 32644,
+   "latestWkid": 32644,
+   "vcsWkid": 115700,
+   "latestVcsWkid": 115700
+  }
+ },
+ "hasAttachments": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "displayField": "Name",
+ "typeIdField": null,
+ "fields": [
+  {
+   "name": "FID",
+   "type": "esriFieldTypeOID",
+   "alias": "FID",
+   "domain": null
+  },
+  {
+   "name": "Shape",
+   "type": "esriFieldTypeGeometry",
+   "alias": "Shape",
+   "domain": null
+  },
+  {
+   "name": "Name",
+   "type": "esriFieldTypeString",
+   "alias": "Name",
+   "length": 254,
+   "domain": null
+  },
+  {
+   "name": "Ward_No",
+   "type": "esriFieldTypeString",
+   "alias": "Ward_No",
+   "length": 50,
+   "domain": null
+  },
+  {
+   "name": "ULB_Name",
+   "type": "esriFieldTypeString",
+   "alias": "ULB_Name",
+   "length": 100,
+   "domain": null
+  },
+  {
+   "name": "Category",
+   "type": "esriFieldTypeString",
+   "alias": "Category",
+   "length": 100,
+   "domain": null
+  },
+  {
+   "name": "Shape_Area",
+   "type": "esriFieldTypeDouble",
+   "alias": "Shape_Area",
+   "domain": null
+  }
+ ],
+ "relationships": [],
+ "canModifyLayer": false,
+ "canScaleSymbols": false,
+ "hasLabels": false,
+ "capabilities": "Map,Query,Data",
+ "maxRecordCount": 1000,
+ "supportsStatistics": false,
+ "supportsAdvancedQueries": false,
+ "hasZ": true,
+ "hasM": true,
+ "supportedQueryFormats": "JSON, AMF",
+ "ownershipBasedAccessControlForFeatures": {"allowOthersToQuery": true},
+ "useStandardizedQueries": true
+}

@@ -1,0 +1,158 @@
+{
+ "currentVersion": 10.22,
+ "id": 22,
+ "name": "Urban Local Bodies",
+ "type": "Feature Layer",
+ "description": "",
+ "geometryType": "esriGeometryPolygon",
+ "copyrightText": "",
+ "parentLayer": {
+  "id": 21,
+  "name": "New Group Layer"
+ },
+ "subLayers": [],
+ "minScale": 500000,
+ "maxScale": 0,
+ "drawingInfo": {
+  "renderer": {
+   "type": "uniqueValue",
+   "field1": "Category",
+   "field2": null,
+   "field3": null,
+   "fieldDelimiter": ", ",
+   "defaultSymbol": null,
+   "defaultLabel": null,
+   "uniqueValueInfos": [
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        115,
+        0,
+        76,
+        255
+       ],
+       "width": 3
+      }
+     },
+     "value": "Municipal Corporation",
+     "label": "Municipal Corporation",
+     "description": ""
+    },
+    {
+     "symbol": {
+      "type": "esriSFS",
+      "style": "esriSFSSolid",
+      "color": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "outline": {
+       "type": "esriSLS",
+       "style": "esriSLSSolid",
+       "color": [
+        230,
+        152,
+        0,
+        255
+       ],
+       "width": 7
+      }
+     },
+     "value": "Municipality",
+     "label": "Municipality",
+     "description": ""
+    }
+   ]
+  },
+  "transparency": 0,
+  "labelingInfo": null
+ },
+ "defaultVisibility": true,
+ "extent": {
+  "xmin": 123552.02680000011,
+  "ymin": 1756055.3112000003,
+  "xmax": 487087.0767000001,
+  "ymax": 2181635.2152999993,
+  "spatialReference": {
+   "wkid": 32644,
+   "latestWkid": 32644
+  }
+ },
+ "hasAttachments": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "displayField": "ULB_Name",
+ "typeIdField": null,
+ "fields": [
+  {
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID",
+   "alias": "FID",
+   "domain": null
+  },
+  {
+   "name": "Shape",
+   "type": "esriFieldTypeGeometry",
+   "alias": "Shape",
+   "domain": null
+  },
+  {
+   "name": "ULB_Name",
+   "type": "esriFieldTypeString",
+   "alias": "ULB_Name",
+   "length": 100,
+   "domain": null
+  },
+  {
+   "name": "Category",
+   "type": "esriFieldTypeString",
+   "alias": "Category",
+   "length": 100,
+   "domain": null
+  },
+  {
+   "name": "Shape_Length",
+   "type": "esriFieldTypeDouble",
+   "alias": "Shape_Length",
+   "domain": null
+  },
+  {
+   "name": "Shape_Area",
+   "type": "esriFieldTypeDouble",
+   "alias": "Shape_Area",
+   "domain": null
+  },
+  {
+   "name": "Remarks_District_Office",
+   "type": "esriFieldTypeString",
+   "alias": "Remarks_District_Office",
+   "length": 250,
+   "domain": null
+  }
+ ],
+ "relationships": [],
+ "canModifyLayer": false,
+ "canScaleSymbols": false,
+ "hasLabels": false,
+ "capabilities": "Map,Query,Data",
+ "maxRecordCount": 1000,
+ "supportsStatistics": true,
+ "supportsAdvancedQueries": true,
+ "hasZ": true,
+ "hasM": true,
+ "supportedQueryFormats": "JSON, AMF",
+ "ownershipBasedAccessControlForFeatures": {"allowOthersToQuery": true},
+ "useStandardizedQueries": true
+}

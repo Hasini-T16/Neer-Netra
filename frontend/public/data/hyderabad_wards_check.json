@@ -1,0 +1,38 @@
+{
+ "displayFieldName": "Name",
+ "fieldAliases": {
+  "Name": "Name",
+  "Ward_No": "Ward_No",
+  "ULB_Name": "ULB_Name",
+  "Category": "Category"
+ },
+ "fields": [
+  {
+   "name": "Name",
+   "type": "esriFieldTypeString",
+   "alias": "Name",
+   "length": 254
+  },
+  {
+   "name": "Ward_No",
+   "type": "esriFieldTypeString",
+   "alias": "Ward_No",
+   "length": 50
+  },
+  {
+   "name": "ULB_Name",
+   "type": "esriFieldTypeString",
+   "alias": "ULB_Name",
+   "length": 100
+  },
+  {
+   "name": "Category",
+   "type": "esriFieldTypeString",
+   "alias": "Category",
+   "length": 100
+  }
+ ],
+ "features": [
+  
+ ]
+}

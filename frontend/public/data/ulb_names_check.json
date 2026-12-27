@@ -1,0 +1,5017 @@
+{
+ "displayFieldName": "Name",
+ "fieldAliases": {
+  "ULB_Name": "ULB_Name"
+ },
+ "fields": [
+  {
+   "name": "ULB_Name",
+   "type": "esriFieldTypeString",
+   "alias": "ULB_Name",
+   "length": 100
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy"
+   }
+  }
+ ],
+ "exceededTransferLimit": true
+}

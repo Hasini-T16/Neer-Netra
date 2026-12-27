@@ -1,0 +1,263 @@
+{
+ "displayFieldName": "ULB_Name",
+ "fieldAliases": {
+  "ULB_Name": "ULB_Name",
+  "Category": "Category"
+ },
+ "fields": [
+  {
+   "name": "ULB_Name",
+   "type": "esriFieldTypeString",
+   "alias": "ULB_Name",
+   "length": 100
+  },
+  {
+   "name": "Category",
+   "type": "esriFieldTypeString",
+   "alias": "Category",
+   "length": 100
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "ULB_Name": "Adibatla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Ameenpur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bandlaguda Jagir",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bollaram",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dammaiguda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dundigal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Ghatkeshar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gundlapochampally",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Ibrahimpatnam",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jalpally",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jawaharnagar",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kompally",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Manikonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Medchal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Nagaram",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Narsapur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Narsingi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Pedda Amberpet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Peerzadiguda",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Pochampalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Pocharam",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Sangareddy (M )",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Shadnagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Shamshabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Shankarpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Tellapur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Thumkunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Toopran",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Tukkuguda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Turkyamjal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Yadagiripally",
+    "Category": "Municipality"
+   }
+  }
+ ]
+}

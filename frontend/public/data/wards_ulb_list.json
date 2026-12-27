@@ -1,0 +1,6024 @@
+{
+ "displayFieldName": "Name",
+ "fieldAliases": {
+  "ULB_Name": "ULB_Name",
+  "Category": "Category"
+ },
+ "fields": [
+  {
+   "name": "ULB_Name",
+   "type": "esriFieldTypeString",
+   "alias": "ULB_Name",
+   "length": 100
+  },
+  {
+   "name": "Category",
+   "type": "esriFieldTypeString",
+   "alias": "Category",
+   "length": 100
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Siddipet (M + OG)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Zahirabad_U",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Achampeta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Adilabad(u)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alair",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Alampur (P)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amangal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Amarchinta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Andole",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Armur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Atmakur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Banswada",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellampalli",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhainsa",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bheemgal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhongir",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhoothpur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bhupalpalle",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Bellal Tarafa (Bodhan Rural)",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chandur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chennur",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Cherial",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Chityala",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choppadandi",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Choutuppal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Devarakonda",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dharmapuri",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dornakal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Dubbak",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gadwal Rural",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Gajwel",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Anumula",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Husnabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzurabad",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Huzur nagar",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Aiza",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jadcherla",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jagityal",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jammikunta",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Jangaon",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kothapet",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kalwakurthy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  },
+  {
+   "attributes": {
+    "ULB_Name": "Kamareddy",
+    "Category": "Municipality"
+   }
+  }
+ ],
+ "exceededTransferLimit": true
+}

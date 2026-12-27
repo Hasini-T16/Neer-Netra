@@ -1,0 +1,1141 @@
+{
+ "displayFieldName": "Name",
+ "fieldAliases": {
+  "Name": "Name",
+  "Ward_No": "Ward_No",
+  "ULB_Name": "ULB_Name",
+  "Category": "Category"
+ },
+ "fields": [
+  {
+   "name": "Name",
+   "type": "esriFieldTypeString",
+   "alias": "Name",
+   "length": 254
+  },
+  {
+   "name": "Ward_No",
+   "type": "esriFieldTypeString",
+   "alias": "Ward_No",
+   "length": 50
+  },
+  {
+   "name": "ULB_Name",
+   "type": "esriFieldTypeString",
+   "alias": "ULB_Name",
+   "length": 100
+  },
+  {
+   "name": "Category",
+   "type": "esriFieldTypeString",
+   "alias": "Category",
+   "length": 100
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "Name": "1",
+    "Ward_No": "1",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "2",
+    "Ward_No": "2",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "3",
+    "Ward_No": "3",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "4",
+    "Ward_No": "4",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "6",
+    "Ward_No": "6",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "7",
+    "Ward_No": "7",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "8",
+    "Ward_No": "8",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "9",
+    "Ward_No": "9",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "10",
+    "Ward_No": "10",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "11",
+    "Ward_No": "11",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "12",
+    "Ward_No": "12",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "13",
+    "Ward_No": "13",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "14",
+    "Ward_No": "14",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "15",
+    "Ward_No": "15",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "16",
+    "Ward_No": "16",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "17",
+    "Ward_No": "17",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "18",
+    "Ward_No": "18",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "19",
+    "Ward_No": "19",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "20",
+    "Ward_No": "20",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "21",
+    "Ward_No": "21",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "22",
+    "Ward_No": "22",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "23",
+    "Ward_No": "23",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "24",
+    "Ward_No": "24",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "25",
+    "Ward_No": "25",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "26",
+    "Ward_No": "26",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "27",
+    "Ward_No": "27",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "28",
+    "Ward_No": "28",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "29",
+    "Ward_No": "29",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "30",
+    "Ward_No": "30",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "31",
+    "Ward_No": "31",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "32",
+    "Ward_No": "32",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "33",
+    "Ward_No": "33",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "34",
+    "Ward_No": "34",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "35",
+    "Ward_No": "35",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "36",
+    "Ward_No": "36",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "37",
+    "Ward_No": "37",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "38",
+    "Ward_No": "38",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "39",
+    "Ward_No": "39",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "40",
+    "Ward_No": "40",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "41",
+    "Ward_No": "41",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "42",
+    "Ward_No": "42",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "43",
+    "Ward_No": "43",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "44",
+    "Ward_No": "44",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "45",
+    "Ward_No": "45",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "46",
+    "Ward_No": "46",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "5",
+    "Ward_No": "5",
+    "ULB_Name": "Meerpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "23",
+    "Ward_No": "23",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "24",
+    "Ward_No": "24",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "25",
+    "Ward_No": "25",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "26",
+    "Ward_No": "26",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "27",
+    "Ward_No": "27",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "28",
+    "Ward_No": "28",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "1",
+    "Ward_No": "1",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "2",
+    "Ward_No": "2",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "3",
+    "Ward_No": "3",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "4",
+    "Ward_No": "4",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "5",
+    "Ward_No": "5",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "6",
+    "Ward_No": "6",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "7",
+    "Ward_No": "7",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "8",
+    "Ward_No": "8",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "9",
+    "Ward_No": "9",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "10",
+    "Ward_No": "10",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "11",
+    "Ward_No": "11",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "12",
+    "Ward_No": "12",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "13",
+    "Ward_No": "13",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "14",
+    "Ward_No": "14",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "15",
+    "Ward_No": "15",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "16",
+    "Ward_No": "16",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "17",
+    "Ward_No": "17",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "18",
+    "Ward_No": "18",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "19",
+    "Ward_No": "19",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "20",
+    "Ward_No": "20",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "21",
+    "Ward_No": "21",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "22",
+    "Ward_No": "22",
+    "ULB_Name": "Boduppal",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "7",
+    "Ward_No": "7",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "20",
+    "Ward_No": "20",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "1",
+    "Ward_No": "1",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "19",
+    "Ward_No": "19",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "18",
+    "Ward_No": "18",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "17",
+    "Ward_No": "17",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "2",
+    "Ward_No": "2",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "15",
+    "Ward_No": "15",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "16",
+    "Ward_No": "16",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "21",
+    "Ward_No": "21",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "6",
+    "Ward_No": "6",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "25",
+    "Ward_No": "25",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "4",
+    "Ward_No": "4",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "3",
+    "Ward_No": "3",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "24",
+    "Ward_No": "24",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "32",
+    "Ward_No": "32",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "31",
+    "Ward_No": "31",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "23",
+    "Ward_No": "23",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "22",
+    "Ward_No": "22",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "29",
+    "Ward_No": "29",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "30",
+    "Ward_No": "30",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "8",
+    "Ward_No": "8",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "27",
+    "Ward_No": "27",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "26",
+    "Ward_No": "26",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "9",
+    "Ward_No": "9",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "28",
+    "Ward_No": "28",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "12",
+    "Ward_No": "12",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "14",
+    "Ward_No": "14",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "11",
+    "Ward_No": "11",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "13",
+    "Ward_No": "13",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "10",
+    "Ward_No": "10",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": "33",
+    "Ward_No": "33",
+    "ULB_Name": "Nizampet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "16",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "15",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "25",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "4",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "18",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "28",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "14",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "17",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "7",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "2",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "30",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "32",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "31",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "22",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "23",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "20",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "13",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "10",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "6",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "8",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "24",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "29",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "26",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "27",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "12",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "9",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "11",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "5",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "3",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "19",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "21",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  },
+  {
+   "attributes": {
+    "Name": " ",
+    "Ward_No": "1",
+    "ULB_Name": "Badangpet",
+    "Category": "Municipal Corporation"
+   }
+  }
+ ]
+}
