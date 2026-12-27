@@ -5,14 +5,22 @@ import uuid
 from io import BytesIO
 from pathlib import Path
 
+import httpx
 import imagehash
 from PIL import Image, ImageOps, ExifTags, UnidentifiedImageError
 from fastapi import APIRouter, Depends, File, Form, HTTPException, UploadFile
 from sqlalchemy.orm import Session
 
-from app.core.config import get_settings
+from app.core.config import Settings, get_settings
 from app.core.database import get_db
 from app.models.report import CitizenReport
+from app.services.supabase_storage import (
+    DEFAULT_TIMEOUT_SECONDS,
+    SupabaseStorageError,
+    delete_photo,
+    load_photo_bytes,
+    upload_photo,
+)
 
 
 router = APIRouter(prefix="/reports", tags=["Citizen Reports"])
@@ -272,11 +280,40 @@ def check_photo_location(
     return "GPS_MATCH", distance
 
 
+def _get_existing_photo_bytes(
+    photo_url: str,
+    upload_dir: Path,
+    *,
+    settings: Settings | None = None,
+    photo_cache: dict[str, bytes | None] | None = None,
+    http_client: httpx.Client | None = None,
+) -> bytes | None:
+    """Retrieve a historical report photo from Supabase Storage or local /uploads/."""
+    if photo_cache is not None and photo_url in photo_cache:
+        return photo_cache[photo_url]
+
+    content = load_photo_bytes(
+        photo_url,
+        upload_dir,
+        settings=settings,
+        client=http_client,
+    )
+
+    if photo_cache is not None:
+        photo_cache[photo_url] = content
+
+    return content
+
+
 def find_duplicate_report(
     content_hash: str,
     perceptual_hash: int,
     db: Session,
     upload_dir: Path,
+    *,
+    settings: Settings | None = None,
+    photo_cache: dict[str, bytes | None] | None = None,
+    http_client: httpx.Client | None = None,
 ) -> tuple[str, str, int | None] | None:
     """
     Detect exact and perceptual duplicates.
@@ -293,14 +330,17 @@ def find_duplicate_report(
         if not report.photo_url:
             continue
 
-        filename = Path(report.photo_url).name
-        existing_path = upload_dir / filename
-
         try:
-            if not existing_path.is_file():
-                continue
+            existing_content = _get_existing_photo_bytes(
+                report.photo_url,
+                upload_dir,
+                settings=settings,
+                photo_cache=photo_cache,
+                http_client=http_client,
+            )
 
-            existing_content = existing_path.read_bytes()
+            if existing_content is None:
+                continue
 
             existing_hash = calculate_sha256(existing_content)
 
@@ -332,6 +372,10 @@ def find_crop_similarity_candidate(
     incoming_crop_hash,
     db: Session,
     upload_dir: Path,
+    *,
+    settings: Settings | None = None,
+    photo_cache: dict[str, bytes | None] | None = None,
+    http_client: httpx.Client | None = None,
 ) -> tuple[str, int, int] | None:
     """
     Find possible cropped or modified copies.
@@ -352,14 +396,18 @@ def find_crop_similarity_candidate(
         if not report.photo_url:
             continue
 
-        filename = Path(report.photo_url).name
-        existing_path = upload_dir / filename
-
         try:
-            if not existing_path.is_file():
+            existing_content = _get_existing_photo_bytes(
+                report.photo_url,
+                upload_dir,
+                settings=settings,
+                photo_cache=photo_cache,
+                http_client=http_client,
+            )
+
+            if existing_content is None:
                 continue
 
-            existing_content = existing_path.read_bytes()
             existing_crop_hash = calculate_crop_hash(existing_content)
 
             matches, distance = incoming_crop_hash.hash_diff(
@@ -462,27 +510,34 @@ async def create_report(
     )
 
     upload_dir = Path(settings.upload_dir)
-    upload_dir.mkdir(parents=True, exist_ok=True)
+    photo_cache: dict[str, bytes | None] = {}
 
-    duplicate = find_duplicate_report(
-        content_hash=content_hash,
-        perceptual_hash=perceptual_hash,
-        db=db,
-        upload_dir=upload_dir,
-    )
-
-    # Crop-resistant matching runs only when the existing duplicate
-    # checks did not already find a match.
-    crop_candidate = None
-
-    if duplicate is None:
-        incoming_crop_hash = calculate_crop_hash(content)
-
-        crop_candidate = find_crop_similarity_candidate(
-            incoming_crop_hash=incoming_crop_hash,
+    with httpx.Client(timeout=DEFAULT_TIMEOUT_SECONDS) as http_client:
+        duplicate = find_duplicate_report(
+            content_hash=content_hash,
+            perceptual_hash=perceptual_hash,
             db=db,
             upload_dir=upload_dir,
+            settings=settings,
+            photo_cache=photo_cache,
+            http_client=http_client,
         )
+
+        # Crop-resistant matching runs only when the existing duplicate
+        # checks did not already find a match.
+        crop_candidate = None
+
+        if duplicate is None:
+            incoming_crop_hash = calculate_crop_hash(content)
+
+            crop_candidate = find_crop_similarity_candidate(
+                incoming_crop_hash=incoming_crop_hash,
+                db=db,
+                upload_dir=upload_dir,
+                settings=settings,
+                photo_cache=photo_cache,
+                http_client=http_client,
+            )
 
     is_duplicate = duplicate is not None
 
@@ -525,18 +580,28 @@ async def create_report(
         report_status = "PENDING"
 
     filename = f"{uuid.uuid4()}{extension}"
-    file_path = upload_dir / filename
+    object_path = filename
 
     try:
-        with file_path.open("wb") as image_file:
-            image_file.write(content)
+        photo_url = upload_photo(
+            content=content,
+            object_path=object_path,
+            content_type=photo.content_type or "application/octet-stream",
+            settings=settings,
+        )
+    except SupabaseStorageError:
+        raise HTTPException(
+            502,
+            "Unable to upload the photograph to cloud storage.",
+        )
 
+    try:
         report = CitizenReport(
             location_name=location_name.strip(),
             description=description.strip(),
             latitude=latitude,
             longitude=longitude,
-            photo_url=f"/uploads/{filename}",
+            photo_url=photo_url,
             depth_cm=depth_cm,
             report_source=report_source,
             source_details=source_details.strip() if source_details else None,
@@ -553,7 +618,7 @@ async def create_report(
 
     except Exception:
         db.rollback()
-        file_path.unlink(missing_ok=True)
+        delete_photo(object_path, settings=settings)
         raise HTTPException(500, "Unable to save the flood report.")
 
     warnings = []

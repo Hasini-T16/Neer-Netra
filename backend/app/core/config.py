@@ -14,6 +14,7 @@ class Settings(BaseSettings):
     database_url: str = ""
     supabase_url: str = ""
     supabase_service_key: str = ""
+    supabase_storage_bucket: str = "neer-netra-reports"
 
     upload_dir: str = "./uploads"
     max_upload_mb: int = 10
@@ -40,6 +41,11 @@ class Settings(BaseSettings):
         if url.startswith("postgresql://"):
             return "postgresql+psycopg://" + url[len("postgresql://"):]
         return url
+
+    @property
+    def supabase_storage_configured(self) -> bool:
+        """Return True when Supabase URL and service key are both set."""
+        return bool(self.supabase_url.strip() and self.supabase_service_key.strip())
 
 
 @lru_cache
