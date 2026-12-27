@@ -1,0 +1,393 @@
+{
+  "status": "AVAILABLE",
+  "processing_status": "PROCESSED_VV_BACKSCATTER",
+  "data_origin": "REAL",
+  "source": "Copernicus Sentinel-1 RTC (Microsoft Planetary Computer STAC)",
+  "resolution_m": 10,
+  "retrieved_at_utc": "2026-12-21T04:57:29.626340+00:00",
+  "overlay_available": true,
+  "active_scene": {
+    "scene_id": "S1D_IW_GRDH_1SDV_20261208T003816_20261208T003841_005806_00B2E5_rtc",
+    "acquisition_date": "2026-12-08T00:38:28.676977Z",
+    "platform": "sentinel-1d",
+    "orbit_state": "descending",
+    "relative_orbit": 165,
+    "polarizations": [
+      "VV",
+      "VH"
+    ],
+    "resolution_m": 10,
+    "bbox": [
+      77.03555592966256,
+      16.290100273774,
+      79.66037297048683,
+      18.22951102176312
+    ],
+    "footprint_geojson": {
+      "type": "Feature",
+      "properties": {
+        "scene_id": "S1D_IW_GRDH_1SDV_20261208T003816_20261208T003841_005806_00B2E5_rtc",
+        "acquisition_date": "2026-12-08T00:38:28.676977Z",
+        "platform": "sentinel-1d"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.40679345745059,
+              16.566010937249814
+            ],
+            [
+              79.66037297048683,
+              17.801301029669087
+            ],
+            [
+              77.32594054473071,
+              18.22951102176312
+            ],
+            [
+              77.03555592966256,
+              16.72153882668636
+            ],
+            [
+              79.34686356141668,
+              16.290100273774
+            ],
+            [
+              79.40679345745059,
+              16.566010937249814
+            ]
+          ]
+        ]
+      }
+    },
+    "raster_stats": {
+      "valid_coverage_pct": 100.0,
+      "low_backscatter_pct": 3.9,
+      "mean_intensity_0_255": 133.4,
+      "usable_raster": true
+    },
+    "preview_url": "/api/v1/satellite/sar/preview/S1D_IW_GRDH_1SDV_20261208T003816_20261208T003841_005806_00B2E5_rtc",
+    "overlay_bounds": [
+      [
+        17.2,
+        78.2
+      ],
+      [
+        17.6,
+        78.65
+      ]
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": "S1D_IW_GRDH_1SDV_20261208T003816_20261208T003841_005806_00B2E5_rtc",
+      "acquisition_date": "2026-12-08T00:38:28.676977Z",
+      "platform": "sentinel-1d",
+      "orbit_state": "descending",
+      "relative_orbit": 165,
+      "polarizations": [
+        "VV",
+        "VH"
+      ],
+      "resolution_m": 10,
+      "bbox": [
+        77.03555592966256,
+        16.290100273774,
+        79.66037297048683,
+        18.22951102176312
+      ],
+      "footprint_geojson": {
+        "type": "Feature",
+        "properties": {
+          "scene_id": "S1D_IW_GRDH_1SDV_20261208T003816_20261208T003841_005806_00B2E5_rtc",
+          "acquisition_date": "2026-12-08T00:38:28.676977Z",
+          "platform": "sentinel-1d"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                79.40679345745059,
+                16.566010937249814
+              ],
+              [
+                79.66037297048683,
+                17.801301029669087
+              ],
+              [
+                77.32594054473071,
+                18.22951102176312
+              ],
+              [
+                77.03555592966256,
+                16.72153882668636
+              ],
+              [
+                79.34686356141668,
+                16.290100273774
+              ],
+              [
+                79.40679345745059,
+                16.566010937249814
+              ]
+            ]
+          ]
+        }
+      },
+      "raster_stats": {
+        "valid_coverage_pct": 100.0,
+        "low_backscatter_pct": 3.9,
+        "mean_intensity_0_255": 133.4,
+        "usable_raster": true
+      },
+      "preview_url": "/api/v1/satellite/sar/preview/S1D_IW_GRDH_1SDV_20261208T003816_20261208T003841_005806_00B2E5_rtc",
+      "overlay_bounds": [
+        [
+          17.2,
+          78.2
+        ],
+        [
+          17.6,
+          78.65
+        ]
+      ]
+    },
+    {
+      "scene_id": "S1D_IW_GRDH_1SDV_20261114T003817_20261114T003842_005456_00A6B6_rtc",
+      "acquisition_date": "2026-11-14T00:38:29.625954Z",
+      "platform": "sentinel-1d",
+      "orbit_state": "descending",
+      "relative_orbit": 165,
+      "polarizations": [
+        "VV",
+        "VH"
+      ],
+      "resolution_m": 10,
+      "bbox": [
+        77.03565697743065,
+        16.290012104367474,
+        79.66056298109777,
+        18.229337873813087
+      ],
+      "footprint_geojson": {
+        "type": "Feature",
+        "properties": {
+          "scene_id": "S1D_IW_GRDH_1SDV_20261114T003817_20261114T003842_005456_00A6B6_rtc",
+          "acquisition_date": "2026-11-14T00:38:29.625954Z",
+          "platform": "sentinel-1d"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                79.40707157762293,
+                16.56637454354191
+              ],
+              [
+                79.66056298109777,
+                17.801121594829446
+              ],
+              [
+                77.32632189534469,
+                18.229337873813087
+              ],
+              [
+                77.03565697743065,
+                16.72117990324727
+              ],
+              [
+                79.34714500586043,
+                16.290012104367474
+              ],
+              [
+                79.40707157762293,
+                16.56637454354191
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "scene_id": "S1D_IW_GRDH_1SDV_20261102T003817_20261102T003842_005281_00A0BC_rtc",
+      "acquisition_date": "2026-11-02T00:38:30.100578Z",
+      "platform": "sentinel-1d",
+      "orbit_state": "descending",
+      "relative_orbit": 165,
+      "polarizations": [
+        "VV",
+        "VH"
+      ],
+      "resolution_m": 10,
+      "bbox": [
+        77.03584227841213,
+        16.289922471914917,
+        79.66065731201614,
+        18.229428071317024
+      ],
+      "footprint_geojson": {
+        "type": "Feature",
+        "properties": {
+          "scene_id": "S1D_IW_GRDH_1SDV_20261102T003817_20261102T003842_005281_00A0BC_rtc",
+          "acquisition_date": "2026-11-02T00:38:30.100578Z",
+          "platform": "sentinel-1d"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                79.40698382384673,
+                16.56565091377069
+              ],
+              [
+                79.66065731201614,
+                17.801122240740437
+              ],
+              [
+                77.32631999948592,
+                18.229428071317024
+              ],
+              [
+                77.03584227841213,
+                16.721273679920554
+              ],
+              [
+                79.34723932546213,
+                16.289922471914917
+              ],
+              [
+                79.40698382384673,
+                16.56565091377069
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "scene_id": "S1D_IW_GRDH_1SDV_20261021T003817_20261021T003842_005106_009AB6_rtc",
+      "acquisition_date": "2026-10-21T00:38:30.291268Z",
+      "platform": "sentinel-1d",
+      "orbit_state": "descending",
+      "relative_orbit": 165,
+      "polarizations": [
+        "VV",
+        "VH"
+      ],
+      "resolution_m": 10,
+      "bbox": [
+        77.0362184783136,
+        16.28983649549159,
+        79.66103463572955,
+        18.229346931496313
+      ],
+      "footprint_geojson": {
+        "type": "Feature",
+        "properties": {
+          "scene_id": "S1D_IW_GRDH_1SDV_20261021T003817_20261021T003842_005106_009AB6_rtc",
+          "acquisition_date": "2026-10-21T00:38:30.291268Z",
+          "platform": "sentinel-1d"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                79.40745082405573,
+                16.56583522418098
+              ],
+              [
+                79.66103463572955,
+                17.801124823929783
+              ],
+              [
+                77.32679384371491,
+                18.229346931496313
+              ],
+              [
+                77.0362184783136,
+                16.721190691448832
+              ],
+              [
+                79.34780145638224,
+                16.28983649549159
+              ],
+              [
+                79.40745082405573,
+                16.56583522418098
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "scene_id": "S1D_IW_GRDH_1SDV_20260927T003817_20260927T003842_004756_008E87_rtc",
+      "acquisition_date": "2026-09-27T00:38:30.377279Z",
+      "platform": "sentinel-1d",
+      "orbit_state": "descending",
+      "relative_orbit": 165,
+      "polarizations": [
+        "VV",
+        "VH"
+      ],
+      "resolution_m": 10,
+      "bbox": [
+        77.0355689921154,
+        16.28982771916265,
+        79.66028133723168,
+        18.22914842005685
+      ],
+      "footprint_geojson": {
+        "type": "Feature",
+        "properties": {
+          "scene_id": "S1D_IW_GRDH_1SDV_20260927T003817_20260927T003842_004756_008E87_rtc",
+          "acquisition_date": "2026-09-27T00:38:30.377279Z",
+          "platform": "sentinel-1d"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                79.40661052162214,
+                16.565467319084224
+              ],
+              [
+                79.66028133723168,
+                17.800938930029286
+              ],
+              [
+                77.32585373941875,
+                18.22914842005685
+              ],
+              [
+                77.0355689921154,
+                16.720907563840342
+              ],
+              [
+                79.34667870921326,
+                16.28982771916265
+              ],
+              [
+                79.40661052162214,
+                16.565467319084224
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "status_note": "Real Sentinel-1 VV backscatter raster retrieved for Hyderabad AOI. Low backscatter pixels indicate smooth surfaces (water bodies, calm flooded zones, or smooth tarmac); not a calibrated flood-depth product.",
+  "limitations": [
+    "Radar backscatter (VV) detects surface smoothness; calm water, wet asphalt, and radar shadows can look similar.",
+    "Acquisition cadence depends on Sentinel-1 orbital revisit (~6-12 days).",
+    "Do not treat uncalibrated SAR backscatter alone as street-level flood depth."
+  ]
+}
